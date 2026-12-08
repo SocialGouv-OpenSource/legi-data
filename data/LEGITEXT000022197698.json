@@ -5,8 +5,8 @@
     "id": "LEGITEXT000022197698",
     "intOrdre": 0,
     "title": "Code rural et de la pêche maritime",
-    "dateModif": "2026-11-19",
-    "dateDebutVersion": "2026-11-19",
+    "dateModif": "2026-12-06",
+    "dateDebutVersion": "2026-12-06",
     "dateFinVersion": "2027-01-01"
   },
   "type": "code",
@@ -8336,7 +8336,7 @@
                             "lienModifications": [
                               {
                                 "textCid": "JORFTEXT000000542506",
-                                "textTitle": "Loi n°92-1283 du 11 décembre 1992",
+                                "textTitle": "Loi n° 92-1283 du 11 décembre 1992",
                                 "linkType": "CODIFICATION",
                                 "linkOrientation": "source",
                                 "articleNum": "",
@@ -158682,7 +158682,7 @@
                                 "notaHtml": "",
                                 "num": "L751-40",
                                 "texte": "Les pénalités prévues aux articles L. 471-2 et L. 471-4 du code de la sécurité sociale sont applicables en cas d'agissements identiques ayant lieu dans le cadre de l'application du présent chapitre.",
-                                "texteHtml": "<p></p>Les pénalités prévues aux articles <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006071367&idArticle=LEGIARTI000006584124&dateTexte=&categorieLien=cid\" title=\"Code rural - art. L471-2 (V)\">L. 471-2 </a>et <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006071367&idArticle=LEGIARTI000006584126&dateTexte=&categorieLien=cid\" title=\"Code rural - art. L471-4 (V)\">L. 471-4</a> du code de la sécurité sociale sont applicables en cas d'agissements identiques ayant lieu dans le cadre de l'application du présent chapitre.<p></p><p></p>"
+                                "texteHtml": "<p></p>Les pénalités prévues aux <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006073189&idArticle=LEGIARTI000006743146&dateTexte=&categorieLien=cid\" title=\"Code de la sécurité sociale. - art. L471-2\">articles L. 471-2</a> et <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006073189&idArticle=LEGIARTI000006743150&dateTexte=&categorieLien=cid\" title=\"Code de la sécurité sociale. - art. L471-4\">L. 471-4 du code de la sécurité sociale</a> sont applicables en cas d'agissements identiques ayant lieu dans le cadre de l'application du présent chapitre.<p></p><p></p>"
                               },
                               "type": "article"
                             }
@@ -420379,41 +420379,50 @@
                                     "articleVersions": [
                                       {
                                         "id": "LEGIARTI000054370203",
-                                        "etat": "VIGUEUR",
+                                        "etat": "MODIFIE",
                                         "version": "1.0",
                                         "dateDebut": 1782950400000,
+                                        "dateFin": 1796515200000,
+                                        "numero": null,
+                                        "ordre": null
+                                      },
+                                      {
+                                        "id": "LEGIARTI000055198816",
+                                        "etat": "VIGUEUR",
+                                        "version": "2.0",
+                                        "dateDebut": 1796515200000,
                                         "dateFin": 32472144000000,
                                         "numero": null,
                                         "ordre": null
                                       }
                                     ],
                                     "cid": "LEGIARTI000054362993",
-                                    "dateDebut": 1782950400000,
+                                    "dateDebut": 1796515200000,
                                     "dateDebutExtension": 32472144000000,
                                     "dateFin": 32472144000000,
                                     "dateFinExtension": 32472144000000,
                                     "etat": "VIGUEUR",
-                                    "id": "LEGIARTI000054370203",
+                                    "id": "LEGIARTI000055198816",
                                     "intOrdre": 1610612735,
                                     "lienModifications": [
                                       {
-                                        "textCid": "JORFTEXT000054361331",
-                                        "textTitle": "Décret n°2026-578 du 30 juin 2026 - art. 5",
-                                        "linkType": "CREE",
+                                        "textCid": "JORFTEXT000055194524",
+                                        "textTitle": "Décret n°2026-1122 du 3 décembre 2026 - art. 1",
+                                        "linkType": "MODIFIE",
                                         "linkOrientation": "cible",
-                                        "articleNum": "5",
-                                        "articleId": "LEGIARTI000054362621",
+                                        "articleNum": "1",
+                                        "articleId": "LEGIARTI000055197634",
                                         "natureText": "DECRET",
-                                        "datePubliTexte": "2026-07-01",
-                                        "dateSignaTexte": "2026-06-30",
-                                        "dateDebutCible": "2026-07-02"
+                                        "datePubliTexte": "2026-12-05",
+                                        "dateSignaTexte": "2026-12-03",
+                                        "dateDebutCible": "2026-12-06"
                                       }
                                     ],
-                                    "nota": "Conformément au I de l'article 6 du décret n° 2026-578 du 30 juin 2026, ces dispositions, dans leur rédaction résultant du présent décret s'appliquent aux saisines du comité de règlement des différends commerciaux agricoles résultant d'un constat d'échec de la médiation opérée par le médiateur des relations commerciales agricoles à une date postérieure à la publication dudit décret.",
-                                    "notaHtml": "<p>Conformément au I de l'article 6 du décret n° 2026-578 du 30 juin 2026, ces dispositions, dans leur rédaction résultant du présent décret s'appliquent aux saisines du comité de règlement des différends commerciaux agricoles résultant d'un constat d'échec de la médiation opérée par le médiateur des relations commerciales agricoles à une date postérieure à la publication dudit décret.</p>",
+                                    "nota": "",
+                                    "notaHtml": "",
                                     "num": "R631-4-5",
-                                    "texte": "A peine d'irrecevabilité, les parties doivent saisir le comité dans un délai d'un mois franc à compter de la réception de la notification du constat d'échec de la médiation.",
-                                    "texteHtml": "<p align=\"left\">A peine d'irrecevabilité, les parties doivent saisir le comité dans un délai d'un mois franc à compter de la réception de la notification du constat d'échec de la médiation.</p>"
+                                    "texte": "Sous peine d'irrecevabilité, les parties doivent saisir le comité dans le délai d'un mois franc prévu par l'article L. 631-28 . Le premier alinéa s'applique aux saisines effectuées en application du II bis de l'article L. 631-24 , même si le délai de quinze jours est dépassé.",
+                                    "texteHtml": "<p align=\"left\">Sous peine d'irrecevabilité, les parties doivent saisir le comité dans le délai d'un mois franc prévu par l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006071367&idArticle=LEGIARTI000029582093&dateTexte=&categorieLien=cid\">L. 631-28</a>.</p><p align=\"left\">Le premier alinéa s'applique aux saisines effectuées en application du II bis de l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006071367&idArticle=LEGIARTI000022524502&dateTexte=&categorieLien=cid\">L. 631-24</a>, même si le délai de quinze jours est dépassé.</p>"
                                   },
                                   "type": "article"
                                 },
@@ -420422,41 +420431,50 @@
                                     "articleVersions": [
                                       {
                                         "id": "LEGIARTI000054370205",
-                                        "etat": "VIGUEUR",
+                                        "etat": "MODIFIE",
                                         "version": "1.0",
                                         "dateDebut": 1782950400000,
+                                        "dateFin": 1796515200000,
+                                        "numero": null,
+                                        "ordre": null
+                                      },
+                                      {
+                                        "id": "LEGIARTI000055198811",
+                                        "etat": "VIGUEUR",
+                                        "version": "2.0",
+                                        "dateDebut": 1796515200000,
                                         "dateFin": 32472144000000,
                                         "numero": null,
                                         "ordre": null
                                       }
                                     ],
                                     "cid": "LEGIARTI000054362995",
-                                    "dateDebut": 1782950400000,
+                                    "dateDebut": 1796515200000,
                                     "dateDebutExtension": 32472144000000,
                                     "dateFin": 32472144000000,
                                     "dateFinExtension": 32472144000000,
                                     "etat": "VIGUEUR",
-                                    "id": "LEGIARTI000054370205",
+                                    "id": "LEGIARTI000055198811",
                                     "intOrdre": 1879048191,
                                     "lienModifications": [
                                       {
-                                        "textCid": "JORFTEXT000054361331",
-                                        "textTitle": "Décret n°2026-578 du 30 juin 2026 - art. 5",
-                                        "linkType": "CREE",
+                                        "textCid": "JORFTEXT000055194524",
+                                        "textTitle": "Décret n°2026-1122 du 3 décembre 2026 - art. 1",
+                                        "linkType": "MODIFIE",
                                         "linkOrientation": "cible",
-                                        "articleNum": "5",
-                                        "articleId": "LEGIARTI000054362621",
+                                        "articleNum": "1",
+                                        "articleId": "LEGIARTI000055197634",
                                         "natureText": "DECRET",
-                                        "datePubliTexte": "2026-07-01",
-                                        "dateSignaTexte": "2026-06-30",
-                                        "dateDebutCible": "2026-07-02"
+                                        "datePubliTexte": "2026-12-05",
+                                        "dateSignaTexte": "2026-12-03",
+                                        "dateDebutCible": "2026-12-06"
                                       }
                                     ],
-                                    "nota": "Conformément au I de l'article 6 du décret n° 2026-578 du 30 juin 2026, ces dispositions, dans leur rédaction résultant du présent décret s'appliquent aux saisines du comité de règlement des différends commerciaux agricoles résultant d'un constat d'échec de la médiation opérée par le médiateur des relations commerciales agricoles à une date postérieure à la publication dudit décret.",
-                                    "notaHtml": "<p>Conformément au I de l'article 6 du décret n° 2026-578 du 30 juin 2026, ces dispositions, dans leur rédaction résultant du présent décret s'appliquent aux saisines du comité de règlement des différends commerciaux agricoles résultant d'un constat d'échec de la médiation opérée par le médiateur des relations commerciales agricoles à une date postérieure à la publication dudit décret.</p>",
+                                    "nota": "",
+                                    "notaHtml": "",
                                     "num": "R631-4-6",
-                                    "texte": "La recevabilité de la saisine du comité est subordonnée à l'information préalable, par la partie qui en est l'auteure, des autres parties. L'information préalable est faite par lettre recommandée avec demande d'avis de réception ou par tout autre moyen permettant d'attester de la date de réception de cette information. La condition de recevabilité énoncée à l'alinéa précédent est satisfaite dès l'envoi de cette information préalable par la partie qui saisit le comité. Si le comité a été saisi avant l'envoi de cette information, l'enregistrement de sa saisine est reporté au jour de la transmission au comité du justificatif de cet envoi, sans que la date de cet enregistrement puisse être postérieure à l'expiration du délai mentionné à l'article R. 631-4-5. Le président du comité informe le médiateur de cette saisine par tout moyen permettant d'attester de la date de réception de cette information.",
-                                    "texteHtml": "<p align=\"left\">La recevabilité de la saisine du comité est subordonnée à l'information préalable, par la partie qui en est l'auteure, des autres parties.</p><p align=\"left\">L'information préalable est faite par lettre recommandée avec demande d'avis de réception ou par tout autre moyen permettant d'attester de la date de réception de cette information. La condition de recevabilité énoncée à l'alinéa précédent est satisfaite dès l'envoi de cette information préalable par la partie qui saisit le comité.</p><p align=\"left\">Si le comité a été saisi avant l'envoi de cette information, l'enregistrement de sa saisine est reporté au jour de la transmission au comité du justificatif de cet envoi, sans que la date de cet enregistrement puisse être postérieure à l'expiration du délai mentionné à l'article R. 631-4-5.</p><p align=\"left\">Le président du comité informe le médiateur de cette saisine par tout moyen permettant d'attester de la date de réception de cette information.</p>"
+                                    "texte": "Sauf lorsque la saisine est effectuée en application du II bis de l'article L. 631-24 , la recevabilité de la saisine du comité est subordonnée à l'information préalable, par la partie qui en est l'auteure, des autres parties. L'information préalable est faite par lettre recommandée avec demande d'avis de réception ou par tout autre moyen permettant d'attester de la date de réception de cette information. La condition de recevabilité énoncée à l'alinéa précédent est satisfaite dès l'envoi de cette information préalable par la partie qui saisit le comité. Si le comité a été saisi avant l'envoi de cette information, l'enregistrement de sa saisine est reporté au jour de la transmission au comité du justificatif de cet envoi, sans que la date de cet enregistrement puisse être postérieure à l'expiration du délai mentionné à l'article R. 631-4-5 . Le président du comité informe le médiateur de cette saisine par tout moyen permettant d'attester de la date de réception de cette information.",
+                                    "texteHtml": "<p align=\"left\">Sauf lorsque la saisine est effectuée en application du II bis de l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006071367&idArticle=LEGIARTI000022524502&dateTexte=&categorieLien=cid\">L. 631-24</a>, la recevabilité de la saisine du comité est subordonnée à l'information préalable, par la partie qui en est l'auteure, des autres parties.</p><p align=\"left\">L'information préalable est faite par lettre recommandée avec demande d'avis de réception ou par tout autre moyen permettant d'attester de la date de réception de cette information. La condition de recevabilité énoncée à l'alinéa précédent est satisfaite dès l'envoi de cette information préalable par la partie qui saisit le comité.</p><p align=\"left\">Si le comité a été saisi avant l'envoi de cette information, l'enregistrement de sa saisine est reporté au jour de la transmission au comité du justificatif de cet envoi, sans que la date de cet enregistrement puisse être postérieure à l'expiration du délai mentionné à l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006071367&idArticle=LEGIARTI000055198816&dateTexte=&categorieLien=id\" title=\"Code rural et de la pêche maritime - art. R631-4-5 (V)\">R. 631-4-5</a>.</p><p align=\"left\">Le président du comité informe le médiateur de cette saisine par tout moyen permettant d'attester de la date de réception de cette information.</p>"
                                   },
                                   "type": "article"
                                 },
@@ -420909,41 +420927,50 @@
                                     "articleVersions": [
                                       {
                                         "id": "LEGIARTI000054370265",
-                                        "etat": "VIGUEUR",
+                                        "etat": "MODIFIE",
                                         "version": "1.0",
                                         "dateDebut": 1782950400000,
+                                        "dateFin": 1796515200000,
+                                        "numero": null,
+                                        "ordre": null
+                                      },
+                                      {
+                                        "id": "LEGIARTI000055198807",
+                                        "etat": "VIGUEUR",
+                                        "version": "2.0",
+                                        "dateDebut": 1796515200000,
                                         "dateFin": 32472144000000,
                                         "numero": null,
                                         "ordre": null
                                       }
                                     ],
                                     "cid": "LEGIARTI000054363019",
-                                    "dateDebut": 1782950400000,
+                                    "dateDebut": 1796515200000,
                                     "dateDebutExtension": 32472144000000,
                                     "dateFin": 32472144000000,
                                     "dateFinExtension": 32472144000000,
                                     "etat": "VIGUEUR",
-                                    "id": "LEGIARTI000054370265",
+                                    "id": "LEGIARTI000055198807",
                                     "intOrdre": 1073741823,
                                     "lienModifications": [
                                       {
-                                        "textCid": "JORFTEXT000054361331",
-                                        "textTitle": "Décret n°2026-578 du 30 juin 2026 - art. 5",
-                                        "linkType": "CREE",
+                                        "textCid": "JORFTEXT000055194524",
+                                        "textTitle": "Décret n°2026-1122 du 3 décembre 2026 - art. 1",
+                                        "linkType": "MODIFIE",
                                         "linkOrientation": "cible",
-                                        "articleNum": "5",
-                                        "articleId": "LEGIARTI000054362621",
+                                        "articleNum": "1",
+                                        "articleId": "LEGIARTI000055197634",
                                         "natureText": "DECRET",
-                                        "datePubliTexte": "2026-07-01",
-                                        "dateSignaTexte": "2026-06-30",
-                                        "dateDebutCible": "2026-07-02"
+                                        "datePubliTexte": "2026-12-05",
+                                        "dateSignaTexte": "2026-12-03",
+                                        "dateDebutCible": "2026-12-06"
                                       }
                                     ],
-                                    "nota": "Conformément au I de l'article 6 du décret n° 2026-578 du 30 juin 2026, ces dispositions, dans leur rédaction résultant du présent décret s'appliquent aux saisines du comité de règlement des différends commerciaux agricoles résultant d'un constat d'échec de la médiation opérée par le médiateur des relations commerciales agricoles à une date postérieure à la publication dudit décret.",
-                                    "notaHtml": "<p>Conformément au I de l'article 6 du décret n° 2026-578 du 30 juin 2026, ces dispositions, dans leur rédaction résultant du présent décret s'appliquent aux saisines du comité de règlement des différends commerciaux agricoles résultant d'un constat d'échec de la médiation opérée par le médiateur des relations commerciales agricoles à une date postérieure à la publication dudit décret.</p>",
+                                    "nota": "",
+                                    "notaHtml": "",
                                     "num": "R631-4-17",
-                                    "texte": "Le comité réuni pour statuer sur un litige est composé de ses cinq membres titulaires. En cas d'indisponibilité d'un membre titulaire, ou si celui-ci est tenu de se déporter en raison d'un risque de conflit d'intérêts, il est remplacé par son suppléant.",
-                                    "texteHtml": "<p align=\"left\">Le comité réuni pour statuer sur un litige est composé de ses cinq membres titulaires. En cas d'indisponibilité d'un membre titulaire, ou si celui-ci est tenu de se déporter en raison d'un risque de conflit d'intérêts, il est remplacé par son suppléant.</p>"
+                                    "texte": "Le comité délibère dans les conditions prévues au deuxième alinéa de l'article L. 631-28-2 . En cas d'indisponibilité d'un membre titulaire, ou si celui-ci est tenu de se déporter en raison d'un risque de conflit d'intérêts, il est remplacé par son suppléant.",
+                                    "texteHtml": "<p align=\"left\">Le comité délibère dans les conditions prévues au deuxième alinéa de l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006071367&idArticle=LEGIARTI000044222371&dateTexte=&categorieLien=cid\">L. 631-28-2</a>. En cas d'indisponibilité d'un membre titulaire, ou si celui-ci est tenu de se déporter en raison d'un risque de conflit d'intérêts, il est remplacé par son suppléant.</p>"
                                   },
                                   "type": "article"
                                 },
@@ -421138,41 +421165,50 @@
                                     "articleVersions": [
                                       {
                                         "id": "LEGIARTI000054370275",
-                                        "etat": "VIGUEUR",
+                                        "etat": "MODIFIE",
                                         "version": "1.0",
                                         "dateDebut": 1782950400000,
+                                        "dateFin": 1796515200000,
+                                        "numero": null,
+                                        "ordre": null
+                                      },
+                                      {
+                                        "id": "LEGIARTI000055198804",
+                                        "etat": "VIGUEUR",
+                                        "version": "2.0",
+                                        "dateDebut": 1796515200000,
                                         "dateFin": 32472144000000,
                                         "numero": null,
                                         "ordre": null
                                       }
                                     ],
                                     "cid": "LEGIARTI000054363031",
-                                    "dateDebut": 1782950400000,
+                                    "dateDebut": 1796515200000,
                                     "dateDebutExtension": 32472144000000,
                                     "dateFin": 32472144000000,
                                     "dateFinExtension": 32472144000000,
                                     "etat": "VIGUEUR",
-                                    "id": "LEGIARTI000054370275",
+                                    "id": "LEGIARTI000055198804",
                                     "intOrdre": 1073741823,
                                     "lienModifications": [
                                       {
-                                        "textCid": "JORFTEXT000054361331",
-                                        "textTitle": "Décret n°2026-578 du 30 juin 2026 - art. 5",
-                                        "linkType": "CREE",
+                                        "textCid": "JORFTEXT000055194524",
+                                        "textTitle": "Décret n°2026-1122 du 3 décembre 2026 - art. 1",
+                                        "linkType": "MODIFIE",
                                         "linkOrientation": "cible",
-                                        "articleNum": "5",
-                                        "articleId": "LEGIARTI000054362621",
+                                        "articleNum": "1",
+                                        "articleId": "LEGIARTI000055197634",
                                         "natureText": "DECRET",
-                                        "datePubliTexte": "2026-07-01",
-                                        "dateSignaTexte": "2026-06-30",
-                                        "dateDebutCible": "2026-07-02"
+                                        "datePubliTexte": "2026-12-05",
+                                        "dateSignaTexte": "2026-12-03",
+                                        "dateDebutCible": "2026-12-06"
                                       }
                                     ],
-                                    "nota": "Conformément au I de l'article 6 du décret n° 2026-578 du 30 juin 2026, ces dispositions, dans leur rédaction résultant du présent décret s'appliquent aux saisines du comité de règlement des différends commerciaux agricoles résultant d'un constat d'échec de la médiation opérée par le médiateur des relations commerciales agricoles à une date postérieure à la publication dudit décret.",
-                                    "notaHtml": "<p>Conformément au I de l'article 6 du décret n° 2026-578 du 30 juin 2026, ces dispositions, dans leur rédaction résultant du présent décret s'appliquent aux saisines du comité de règlement des différends commerciaux agricoles résultant d'un constat d'échec de la médiation opérée par le médiateur des relations commerciales agricoles à une date postérieure à la publication dudit décret.</p>",
+                                    "nota": "",
+                                    "notaHtml": "",
                                     "num": "R631-4-22",
-                                    "texte": "Les décisions du comité sont motivées Elles sont notifiées aux parties et au médiateur par lettre recommandée avec demande d'avis de réception ou par tout autre moyen permettant d'attester de leur date de réception.",
-                                    "texteHtml": "<p align=\"left\">Les décisions du comité sont motivées</p><p align=\"left\">Elles sont notifiées aux parties et au médiateur par lettre recommandée avec demande d'avis de réception ou par tout autre moyen permettant d'attester de leur date de réception.</p>"
+                                    "texte": "Les décisions du comité sont motivées Elles sont notifiées aux parties et au médiateur par lettre recommandée avec demande d'avis de réception ou par tout autre moyen permettant d'attester de leur date de réception. Elles sont notifiées aux ministres chargés de l'agriculture et de l'économie. Le comité peut également les notifier aux représentants de l'Etat dans la région et dans le département dans lesquels les parties sont domiciliées.",
+                                    "texteHtml": "<p align=\"left\">Les décisions du comité sont motivées</p><p align=\"left\">Elles sont notifiées aux parties et au médiateur par lettre recommandée avec demande d'avis de réception ou par tout autre moyen permettant d'attester de leur date de réception.</p><p align=\"left\">Elles sont notifiées aux ministres chargés de l'agriculture et de l'économie. Le comité peut également les notifier aux représentants de l'Etat dans la région et dans le département dans lesquels les parties sont domiciliées.</p>"
                                   },
                                   "type": "article"
                                 },
