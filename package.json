@@ -4,8 +4,8 @@
   "publishConfig": {
     "access": "public"
   },
-  "homepage": "https://github.com/SocialGouv/legi-data",
-  "repository": "https://github.com/SocialGouv/legi-data.git",
+  "homepage": "https://github.com/SocialGouv-OpenSource/legi-data",
+  "repository": "https://github.com/SocialGouv-OpenSource/legi-data.git",
   "main": "./src/index.js",
   "types": "./src/index.d.ts",
   "license": "Apache-2.0",

@@ -34,7 +34,7 @@ Actuellement, seuls 4 codes sont versionnés ici :
 | LEGITEXT000022197698 | Code rural et de la pêche maritime                     |
 | LEGITEXT000031366350 | Code des relations entre le public et l'administration |
 
-Postez [une issue](https://github.com/SocialGouv/legi-data) si vous souhaitez en voir d'autres.
+Postez [une issue](https://github.com/SocialGouv-OpenSource/legi-data) si vous souhaitez en voir d'autres.
 
 ---
 
@@ -200,14 +200,14 @@ The agreement references list is available [here][link-code-references].
 
 ---
 
-[img-coverage]: https://badgen.net/codecov/c/github/SocialGouv/legi-data?style=flat-square
-[img-license]: https://badgen.net/github/license/SocialGouv/legi-data?style=flat-square
+[img-coverage]: https://badgen.net/codecov/c/github/SocialGouv-OpenSource/legi-data?style=flat-square
+[img-license]: https://badgen.net/github/license/SocialGouv-OpenSource/legi-data?style=flat-square
 [img-npm]: https://badgen.net/npm/v/@socialgouv/legi-data?style=flat-square
-[link-coverage]: https://codecov.io/gh/SocialGouv/legi-data
-[link-license]: https://github.com/SocialGouv/legi-data/blob/master/LICENSE
+[link-coverage]: https://codecov.io/gh/SocialGouv-OpenSource/legi-data
+[link-license]: https://github.com/SocialGouv-OpenSource/legi-data/blob/master/LICENSE
 [link-npm]: https://www.npmjs.com/package/legi-data
-[link-code-references]: https://github.com/SocialGouv/legi-data/blob/master/REFERENCES.md
+[link-code-references]: https://github.com/SocialGouv-OpenSource/legi-data/blob/master/REFERENCES.md
 [link-aife-api]: https://piste.gouv.fr/
 [link-dila-api-client]: https://github.com/SocialGouv/dila-api-client
-[link-typings]: https://github.com/SocialGouv/legi-data/blob/master/src/index.d.ts
+[link-typings]: https://github.com/SocialGouv-OpenSource/legi-data/blob/master/src/index.d.ts
 [link-unist]: https://github.com/syntax-tree/unist
