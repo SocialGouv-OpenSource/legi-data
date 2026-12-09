@@ -1,3 +1,10 @@
+## [2.585.1](https://github.com/SocialGouv-OpenSource/legi-data/compare/v2.585.0...v2.585.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* **readme:** drop the dead coverage badge ([a6872ef](https://github.com/SocialGouv-OpenSource/legi-data/commit/a6872ef3f4ad62ceeb45975618acf92a3b07b780))
+
 # [2.585.0](https://github.com/SocialGouv/legi-data/compare/v2.584.0...v2.585.0) (2026-12-09)
 
 
