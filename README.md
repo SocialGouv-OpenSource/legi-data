@@ -1,7 +1,6 @@
 # @socialgouv/legi-data
 
 [![License][img-license]][link-license] [![NPM Version][img-npm]][link-npm]
-[![Code Coverage][img-coverage]][link-coverage]
 
 ---
 
@@ -200,10 +199,8 @@ The agreement references list is available [here][link-code-references].
 
 ---
 
-[img-coverage]: https://badgen.net/codecov/c/github/SocialGouv-OpenSource/legi-data?style=flat-square
 [img-license]: https://badgen.net/github/license/SocialGouv-OpenSource/legi-data?style=flat-square
 [img-npm]: https://badgen.net/npm/v/@socialgouv/legi-data?style=flat-square
-[link-coverage]: https://codecov.io/gh/SocialGouv-OpenSource/legi-data
 [link-license]: https://github.com/SocialGouv-OpenSource/legi-data/blob/master/LICENSE
 [link-npm]: https://www.npmjs.com/package/legi-data
 [link-code-references]: https://github.com/SocialGouv-OpenSource/legi-data/blob/master/REFERENCES.md
