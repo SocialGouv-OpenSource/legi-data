@@ -5,8 +5,8 @@
     "id": "LEGITEXT000006072050",
     "intOrdre": 0,
     "title": "Code du travail",
-    "dateModif": "2026-12-03",
-    "dateDebutVersion": "2026-12-03",
+    "dateModif": "2026-12-06",
+    "dateDebutVersion": "2026-12-06",
     "dateFinVersion": "2026-12-26"
   },
   "type": "code",
@@ -220694,11 +220694,11 @@
                                     "linkType": "MODIFIE",
                                     "linkOrientation": "cible",
                                     "articleNum": "135",
-                                    "articleId": "LEGIARTI000053511577",
+                                    "articleId": "LEGIARTI000055183759",
                                     "natureText": "LOI",
                                     "datePubliTexte": "2026-02-20",
                                     "dateSignaTexte": "2026-02-19",
-                                    "dateDebutCible": "2026-02-21"
+                                    "dateDebutCible": "2026-12-05"
                                   }
                                 ],
                                 "nota": "",
@@ -418735,8 +418735,8 @@
                                     "nota": "",
                                     "notaHtml": "",
                                     "num": "R4312-1-1",
-                                    "texte": "Les tracteurs agricoles ou forestiers et leurs entités techniques, systèmes ou composants sont soumis au règlement (UE) n° 167/2013 du Parlement européen et du Conseil du 5 février 2013 relatif à la réception et à la surveillance du marché des véhicules agricoles et forestiers, dans les conditions définies à l'article 2.3 de ce règlement, ainsi qu'au  décret n° 2005-1236 du 30 septembre 2005 relatif aux règles, prescriptions et procédures applicables aux tracteurs agricoles ou forestiers et à leurs dispositifs.",
-                                    "texteHtml": "<p>Les tracteurs agricoles ou forestiers et leurs entités techniques, systèmes ou composants sont soumis au règlement (UE) n° 167/2013 du Parlement européen et du Conseil du 5 février 2013 relatif à la réception et à la surveillance du marché des véhicules agricoles et forestiers, dans les conditions définies à l'article 2.3 de ce règlement, ainsi qu'au  décret n° 2005-1236 du 30 septembre 2005 relatif aux règles, prescriptions et procédures applicables aux tracteurs agricoles ou forestiers et à leurs dispositifs.</p>"
+                                    "texte": "Les tracteurs agricoles ou forestiers et leurs entités techniques, systèmes ou composants sont soumis au règlement (UE) n° 167/2013 du Parlement européen et du Conseil du 5 février 2013 relatif à la réception et à la surveillance du marché des véhicules agricoles et forestiers, dans les conditions définies à l'article 2.3 de ce règlement, ainsi qu'au décret n° 2005-1236 du 30 septembre 2005 relatif aux règles, prescriptions et procédures applicables aux tracteurs agricoles ou forestiers et à leurs dispositifs.",
+                                    "texteHtml": "<p>Les tracteurs agricoles ou forestiers et leurs entités techniques, systèmes ou composants sont soumis au règlement (UE) n° 167/2013 du Parlement européen et du Conseil du 5 février 2013 relatif à la réception et à la surveillance du marché des véhicules agricoles et forestiers, dans les conditions définies à l'article 2.3 de ce règlement, ainsi qu'au <a href=\"/affichTexte.do?cidTexte=JORFTEXT000000811800&categorieLien=cid\">décret n° 2005-1236 du 30 septembre 2005</a>relatif aux règles, prescriptions et procédures applicables aux tracteurs agricoles ou forestiers et à leurs dispositifs.</p>"
                                   },
                                   "type": "article"
                                 },
@@ -565935,41 +565935,50 @@
                                   },
                                   {
                                     "id": "LEGIARTI000050929401",
-                                    "etat": "VIGUEUR",
+                                    "etat": "MODIFIE",
                                     "version": "6.0",
                                     "dateDebut": 1735689600000,
+                                    "dateFin": 1796515200000,
+                                    "numero": null,
+                                    "ordre": null
+                                  },
+                                  {
+                                    "id": "LEGIARTI000055198796",
+                                    "etat": "VIGUEUR",
+                                    "version": "7.0",
+                                    "dateDebut": 1796515200000,
                                     "dateFin": 32472144000000,
                                     "numero": null,
                                     "ordre": null
                                   }
                                 ],
                                 "cid": "LEGIARTI000018496136",
-                                "dateDebut": 1735689600000,
+                                "dateDebut": 1796515200000,
                                 "dateDebutExtension": 32472144000000,
                                 "dateFin": 32472144000000,
                                 "dateFinExtension": 32472144000000,
                                 "etat": "VIGUEUR",
-                                "id": "LEGIARTI000050929401",
+                                "id": "LEGIARTI000055198796",
                                 "intOrdre": 1610612735,
                                 "lienModifications": [
                                   {
-                                    "textCid": "JORFTEXT000050871641",
-                                    "textTitle": "Décret n°2024-1242 du 30 décembre 2024 - art. 1",
+                                    "textCid": "JORFTEXT000055194463",
+                                    "textTitle": "Décret n°2026-1120 du 4 décembre 2026 - art. 1",
                                     "linkType": "MODIFIE",
                                     "linkOrientation": "cible",
                                     "articleNum": "1",
-                                    "articleId": "LEGIARTI000050924520",
+                                    "articleId": "LEGIARTI000055196003",
                                     "natureText": "DECRET",
-                                    "datePubliTexte": "2024-12-31",
-                                    "dateSignaTexte": "2024-12-30",
-                                    "dateDebutCible": "2025-01-01"
+                                    "datePubliTexte": "2026-12-05",
+                                    "dateSignaTexte": "2026-12-04",
+                                    "dateDebutCible": "2026-12-06"
                                   }
                                 ],
-                                "nota": "Conformément au I de l'article 6 du décret n° 2024-1242 du 30 décembre 2024, ces dispositions entrent en vigueur le 1er janvier 2025, sous réserve des dispositions des II à V dudit article.",
-                                "notaHtml": "<p>Conformément au I de l'article 6 du décret n° 2024-1242 du 30 décembre 2024, ces dispositions entrent en vigueur le 1er janvier 2025, sous réserve des dispositions des II à V dudit article.</p>",
+                                "nota": "",
+                                "notaHtml": "",
                                 "num": "R5411-2",
-                                "texte": "L'inscription sur la liste des demandeurs d'emploi est réalisée : 1° Par elles-mêmes, pour les personnes mentionnées au 1° de l'article L. 5411-1 . L'inscription se fait par voie électronique auprès de l'opérateur France Travail. A défaut de parvenir à s'inscrire par voie électronique, la personne peut procéder à cette inscription dans les services de l'opérateur France Travail en bénéficiant de l'assistance de son personnel ; 2° Par l'opérateur France Travail pour : a) Les personnes mentionnées au 2° de l'article L. 5411-1 lors de la demande de revenu de solidarité active ; b) Les personnes mentionnées aux 3° et 4° de l'article L. 5411-1, sur la demande de l'organisme auprès duquel un accompagnement est sollicité. Toute inscription comporte les informations permettant de procéder à l'identification de la personne, ainsi que la domiciliation qu'elle déclare. Les modalités d'application du présent article sont déterminées par un arrêté du ministre chargé de l'emploi.",
-                                "texteHtml": "<p>L'inscription sur la liste des demandeurs d'emploi est réalisée : <br/><br/>1° Par elles-mêmes, pour les personnes mentionnées au 1° de l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006903807&dateTexte=&categorieLien=cid\">L. 5411-1</a>. L'inscription se fait par voie électronique auprès de l'opérateur France Travail. A défaut de parvenir à s'inscrire par voie électronique, la personne peut procéder à cette inscription dans les services de l'opérateur France Travail en bénéficiant de l'assistance de son personnel ; <br/><br/>2° Par l'opérateur France Travail pour : <br/><br/>a) Les personnes mentionnées au 2° de l'article L. 5411-1 lors de la demande de revenu de solidarité active ; <br/><br/>b) Les personnes mentionnées aux 3° et 4° de l'article L. 5411-1, sur la demande de l'organisme auprès duquel un accompagnement est sollicité. <br/><br/>Toute inscription comporte les informations permettant de procéder à l'identification de la personne, ainsi que la domiciliation qu'elle déclare. <br/><br/>Les modalités d'application du présent article sont déterminées par un arrêté du ministre chargé de l'emploi.</p>"
+                                "texte": "L'inscription sur la liste des demandeurs d'emploi est réalisée : 1° Par les personnes mentionnées au 1° de l' article L. 5411-1 lorsqu'elles procèdent elles-mêmes à leur inscription. L'inscription se fait par voie électronique auprès de l'opérateur France Travail. A défaut de parvenir à s'inscrire par voie électronique, la personne peut procéder à cette inscription dans les services de l'opérateur France Travail en bénéficiant de l'assistance de son personnel ; 2° Par l'opérateur France Travail pour : a) Les personnes mentionnées au 2° de l'article L. 5411-1 lors de la demande de revenu de solidarité active ; b) Les personnes mentionnées aux 3° et 4° de l'article L. 5411-1, sur la demande de l'organisme auprès duquel un accompagnement est sollicité ; c) Les personnes mentionnées au 1° de l'article L. 5411-1, sur leur demande d'inscription, recueillie par un organisme intermédiaire participant à leur parcours d'intégration ou d'accompagnement vers l'emploi et transmise par cet organisme à l'opérateur France Travail. La liste de ces organismes est fixée par arrêté du ministre chargé de l'emploi. Toute inscription comporte les informations permettant de procéder à l'identification de la personne, ainsi que la domiciliation qu'elle déclare. Les organismes mentionnés aux b et c du 2° transmettent à l'opérateur France Travail les informations nécessaires à l'inscription des personnes concernées sur la liste des demandeurs d'emploi. Les modalités d'application du présent article sont déterminées par un arrêté du ministre chargé de l'emploi.",
+                                "texteHtml": "<p>L'inscription sur la liste des demandeurs d'emploi est réalisée :</p><p>1° Par les personnes mentionnées au 1° de l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006903807&dateTexte=&categorieLien=cid\">article L. 5411-1</a> lorsqu'elles procèdent elles-mêmes à leur inscription. L'inscription se fait par voie électronique auprès de l'opérateur France Travail. A défaut de parvenir à s'inscrire par voie électronique, la personne peut procéder à cette inscription dans les services de l'opérateur France Travail en bénéficiant de l'assistance de son personnel ;</p><p>2° Par l'opérateur France Travail pour :</p><p>a) Les personnes mentionnées au 2° de l'article L. 5411-1 lors de la demande de revenu de solidarité active ;</p><p>b) Les personnes mentionnées aux 3° et 4° de l'article L. 5411-1, sur la demande de l'organisme auprès duquel un accompagnement est sollicité ;</p><p>c) Les personnes mentionnées au 1° de l'article L. 5411-1, sur leur demande d'inscription, recueillie par un organisme intermédiaire participant à leur parcours d'intégration ou d'accompagnement vers l'emploi et transmise par cet organisme à l'opérateur France Travail. La liste de ces organismes est fixée par arrêté du ministre chargé de l'emploi.</p><p>Toute inscription comporte les informations permettant de procéder à l'identification de la personne, ainsi que la domiciliation qu'elle déclare.</p><p>Les organismes mentionnés aux b et c du 2° transmettent à l'opérateur France Travail les informations nécessaires à l'inscription des personnes concernées sur la liste des demandeurs d'emploi.</p><p>Les modalités d'application du présent article sont déterminées par un arrêté du ministre chargé de l'emploi.</p>"
                               },
                               "type": "article"
                             },
