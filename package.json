@@ -1,6 +1,6 @@
 {
   "name": "@socialgouv/legi-data",
-  "version": "2.586.0",
+  "version": "2.587.0",
   "publishConfig": {
     "access": "public"
   },
